@@ -1,0 +1,8 @@
+We are looking for a Python Developer with knowledge of:
+Python
+Machine Learning
+SQL
+Flask
+APIs
+Data Structures
+GitHub
